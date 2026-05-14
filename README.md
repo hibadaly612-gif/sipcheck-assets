@@ -1,0 +1,1 @@
+# sipcheck-assets
